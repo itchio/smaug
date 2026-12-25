@@ -1,6 +1,6 @@
 package policies
 
-// This templates generates a sandbox policy file suitable for
+// This template generates a sandbox policy file suitable for
 // running relatively-untrusted apps via itch.
 
 const FirejailTemplate = `

@@ -18,7 +18,7 @@ import (
 // privileges to continue.
 //
 // It'll create a new user account, with a randomly generated
-// username and pasword and store the credentials in the registry,
+// username and password and store the credentials in the registry,
 // in a location specified by settings.
 func (i *instance) Setup(consumer *state.Consumer) error {
 	startTime := time.Now()

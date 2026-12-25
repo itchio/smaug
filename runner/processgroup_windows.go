@@ -38,7 +38,7 @@ func (pg *processGroup) AfterStart() error {
 	err := pg.tryAssignJobObject()
 	if err != nil {
 		pg.consumer.Warnf("No job object support (%s)", err.Error())
-		pg.consumer.Warnf("The 'Running...' indicator and 'Force close' functionality will not work as expected, and ")
+		pg.consumer.Warnf("The 'Running...' indicator and 'Force close' functionality will not work as expected")
 	}
 
 	// ok that SysProcAttr thing is 110% a hack but who are you
