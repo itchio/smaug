@@ -17,7 +17,7 @@ type SetFilePermissionParams struct {
 	// Inherit determines whether permissions also apply to all folders and files
 	// in the container, recursively
 	Inherit bool
-	// Rights if one of "read", "write", "execute", "all", or "full"
+	// Rights is one of "read", "write", "execute", "all", or "full"
 	Rights string
 	// Trustee is the name of the account permissions are granted to or revoked
 	Trustee string

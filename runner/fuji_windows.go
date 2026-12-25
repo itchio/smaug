@@ -27,7 +27,7 @@ var _ Runner = (*fujiRunner)(nil)
 
 func newFujiRunner(params RunnerParams) (Runner, error) {
 	if params.FujiParams.Settings == nil {
-		return nil, fmt.Errorf("FujiParams.Instance should be set")
+		return nil, fmt.Errorf("FujiParams.Settings should be set")
 	}
 
 	fi, err := fuji.NewInstance(params.FujiParams.Settings)
